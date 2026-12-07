@@ -1,0 +1,27 @@
+:root {
+  color-scheme: dark;
+  font-family: system-ui, "Microsoft JhengHei", sans-serif;
+  background: #111a28;
+  color: #eef4ff;
+  line-height: 1.7;
+}
+body { margin: 0; }
+a { color: #a7d9ff; text-underline-offset: .22em; }
+a:focus-visible { outline: 2px solid #a7d9ff; outline-offset: 4px; }
+.shell { width: min(62rem, calc(100% - 2.5rem)); margin-inline: auto; }
+.bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .7rem 1.5rem; padding: 1rem 0; border-bottom: 1px solid #3e536d; }
+nav { display: flex; flex-wrap: wrap; gap: .7rem 1.2rem; }
+.brand { font-weight: 750; color: inherit; text-decoration: none; }
+main { padding: clamp(2rem, 7vw, 5rem) 0 3rem; }
+h1 { font-size: clamp(2rem, 6vw, 4.5rem); line-height: 1.12; margin: 0 0 1rem; }
+h2 { margin-top: 2rem; }
+p, li { max-width: 45rem; }
+.eyebrow, .lead, .card span, .footer { color: #bfcee3; }
+.lead { font-size: 1.16rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: .9rem; }
+.card { display: grid; gap: .35rem; padding: 1.2rem; border: 1px solid #3e536d; border-radius: .7rem; background: #192639; color: inherit; text-decoration: none; }
+.card:hover { border-color: #a7d9ff; }
+.card strong { font-size: 1.22rem; }
+.footer { border-top: 1px solid #3e536d; padding: 1.3rem 0; }
+.skip { position: absolute; top: .5rem; left: .5rem; padding: .5rem; background: #111a28; transform: translateY(-200%); }
+.skip:focus { transform: none; }
